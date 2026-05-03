@@ -1,6 +1,17 @@
 {
-  "generated_at": "2026-05-04T00:00:24",
+  "generated_at": "2026-05-04T00:13:35",
   "updates": [
+    {
+      "id": "PixelHUD1.0.3",
+      "type": "mod",
+      "name": "PixelHUD-1.21.1-1.0.3.jar",
+      "url": "https://raw.githubusercontent.com/ICY-Online/ICY-Resource-Repo/main/files/mods/PixelHUD-1.21.1-1.0.3.jar",
+      "filename": "PixelHUD-1.21.1-1.0.3.jar",
+      "sha256": "472bdb7c94a8131ce542c2af49a8c2e8c27859852917f65a884cac62e2f6219d",
+      "required": true,
+      "changelog": "일부 배틀버그가 수정되었습니다.",
+      "version": "1.21.1"
+    },
     {
       "id": "generated",
       "type": "resourcepack",
@@ -9,7 +20,7 @@
       "filename": "generated.zip",
       "sha256": "bb37dc1d78e2195e1e3373817986cf3ac32c2c2bec81dff18a1d028ef604bc85",
       "required": true,
-      "changelog": "테스트 업데이트"
+      "changelog": "일부 칭호가 추가되었습니다."
     }
   ]
 }
