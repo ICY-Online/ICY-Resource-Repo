@@ -1,0 +1,8 @@
+# Python 캐시
+*.py
+__pycache__
+*.pyc
+
+# 윈도우 시스템 파일
+Thumbs.db
+desktop.ini
