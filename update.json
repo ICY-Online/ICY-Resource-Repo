@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-05-03T23:47:53",
+  "generated_at": "2026-05-04T00:00:24",
   "updates": [
     {
       "id": "generated",
       "type": "resourcepack",
       "name": "generated.zip",
-      "url": "https://raw.githubusercontent.com/ICY-Online/ICY-Resource-Repo/main/files/generated.zip",
+      "url": "https://raw.githubusercontent.com/ICY-Online/ICY-Resource-Repo/main/files/resourcepacks/generated.zip",
       "filename": "generated.zip",
       "sha256": "bb37dc1d78e2195e1e3373817986cf3ac32c2c2bec81dff18a1d028ef604bc85",
       "required": true,
-      "changelog": "새로운 칭호가 업데이트 되었습니다."
+      "changelog": "테스트 업데이트"
     }
   ]
 }
